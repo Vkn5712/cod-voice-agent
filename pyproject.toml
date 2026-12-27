@@ -1,0 +1,16 @@
+[project]
+name = "cod-voice-agent"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = ["fastapi", "httpx", "uvicorn"]
+
+[project.optional-dependencies]
+spoken = ["av", "faster-whisper", "numpy", "piper-tts"]
+test = ["jsonschema", "pytest", "pyyaml"]
+
+[tool.setuptools]
+packages = ["codagent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

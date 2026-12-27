@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.env
+models/
+# real calls hold a real person's number and words
+calls/
+.bolna.json
+site/
+logs/

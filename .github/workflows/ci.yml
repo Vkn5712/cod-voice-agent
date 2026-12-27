@@ -1,0 +1,59 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: pyproject.toml }
+      - run: pip install -e .[test]
+      - run: python -m pytest -q -rs
+
+  # Loads the agent into Bolna's own open-source engine, and checks it against the API spec in Bolna's docs.
+  bolna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip, cache-dependency-path: .github/workflows/ci.yml }
+      - run: pip install "bolna @ git+https://github.com/bolna-ai/bolna@7378438b6d82353883565b56942066b409d6ee42" pytest jsonschema pyyaml
+      - run: curl -fsSL --retry 3 -o "$RUNNER_TEMP/create.md" https://www.bolna.ai/docs/api-reference/agent/v2/create.md
+      - run: python -m pytest -q -rs tests/test_bolna.py
+        env: { BOLNA_DOCS_PAGE: "${{ runner.temp }}/create.md" }
+
+  # The live command with a real cloudflared address: the stand-in for Bolna calls the tools over the public internet.
+  tunnel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: pyproject.toml }
+      - run: pip install -e .[test]
+      - run: |
+          curl -fsSL --retry 3 -o cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
+          sudo install cloudflared /usr/local/bin/
+      - run: python -m pytest -q -rs tests/test_bolna.py
+        env: { LIVE_TUNNEL: "1" }
+
+  publish:
+    needs: [tests, bolna]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: { contents: read, pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: web }
+      - id: deploy
+        uses: actions/deploy-pages@v4
