@@ -8,14 +8,15 @@ A phone agent in Hindi and English for a small Indian online shop. It calls a cu
 
 ## How it did
 
-Each test caller has a wish that the agent is not told. Twelve callers were written after the agent was finished and were called only once it could not change any more.
+Each test caller has a wish that the agent is not told. Twelve callers were kept unused until its instructions were final.
 
 | | Good calls |
 |---|---|
-| Unseen callers, typed, three runs | **34 of 36** |
+| Unseen callers, spoken over a simulated phone line, two runs | **23 of 24** |
+| The same callers, typed, three runs | **34 of 36** |
 | First exam, before two faults were fixed (12 other callers, typed) | 27 of 36 |
 
-The marks are given by code and I have not adjusted them. In the two missed calls the agent did nothing wrong that a caller would notice: it wrote the customer's name in Hindi letters inside an English sentence, and it said the word "kurta" to a stranger who had just said it first.
+The marks are given by code and I have not adjusted them. In the missed spoken call the agent asked an English-speaking stranger a question in Hindi. In the two missed typed calls it did nothing wrong that a caller would notice: it wrote the customer's name in Hindi letters inside an English sentence, and in the other call it said the word "kurta" to a stranger who had just said it first.
 
 In the first exam, two of the nine missed calls were the agent's fault: it could not take back a cancellation. In the other seven the simulated caller left its script, for example by confirming the order that it was told to cancel. Reading the calls that had passed turned up more faults, listed below. Those callers then no longer counted as unseen, so I wrote twelve new ones.
 
@@ -78,12 +79,13 @@ It calls between 10:00 and 19:00 only. The transcript, the cost, Bolna's own lat
 - **Bolna's engine.** CI loads the agent into Bolna's own open-source engine at a fixed commit and builds a tool request with it.
 - **Bolna's API spec.** CI downloads the docs page for creating an agent and validates the agent against the spec in it.
 - **A real tunnel.** CI runs the whole `call` command against a stand-in for Bolna's API, which calls the tools back over a real cloudflared address.
-- **Test calls**, marked by [code](codagent/sim.py) and not by a model: the order in the database must match what the caller wanted. It also fails a call for telling a stranger, promising something untrue, or answering in the other language.
+- **Test calls**, marked by [code](codagent/sim.py) and not by a model: the order in the database must match what the caller wanted. It also fails a call for telling a stranger, promising something untrue, or answering in the other language. How the simulated callers behave is also in [code](codagent/callers.py).
 
 ## Limits
 
 - On a real call Sarvam's voice and recogniser would be used. How well they do with this agent, and how fast it answers, has not been measured.
 - The synthetic callers speak clearly, one at a time, and never interrupt. Real people do not.
+- The line "एक सेकंड" during a tool call is in Hindi in these tests, also for English callers. The agent has an English version, added after the tests. Bolna uses it only when its own language detection reports English, and I have not seen that happen.
 - One order, one shop, slots within seven days, no Sundays.
 - India's telecom regulator, TRAI, has rules for business calls. This project does not implement them, so call only yourself with it.
 

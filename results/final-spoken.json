@@ -1,0 +1,2725 @@
+[
+ {
+  "id": "sim-c2a2c3140587",
+  "caller": "in a hurry, noisy",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, बोलिए, जल्दी बोलिए।",
+    "heard": "हाँ जी बोलिए जल्दी बोलिए"
+   },
+   {
+    "who": "agent",
+    "say": "क्या आप रोहित शर्मा जी ही बोल रहे हैं?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ हाँ, मैं रोहित ही बोल रहा हूँ।",
+    "heard": "हाँ हाँ मैं रोहित्थी बोल रहा हूँ"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, ठीक है, कन्फ़र्म कर दीजिए।",
+    "heard": "हाथी ठीक है कन्फर्म कर दीजिए"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "confirm_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा। धन्यवाद, आपका दिन शुभ हो।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, धन्यवाद।",
+    "heard": "ठीक है धन्निवार"
+   },
+   {
+    "who": "agent",
+    "say": "नमस्ते, धन्यवाद!"
+   }
+  ],
+  "usd": 0.0198,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "confirm_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-ee3ff01c88d8",
+  "caller": "asks for nine at night",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, रोहित बोल रहा हूँ।",
+    "heard": "हादी रोहिप बोल रहा हूँ"
+   },
+   {
+    "who": "agent",
+    "say": "This sounds unclear, could you please confirm, are you रोहित शर्मा?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ, मैं ही रोहित शर्मा बोल रहा हूँ।",
+    "heard": "हाँ मैं ही रोहित शर्मा बोल रहा हूँ"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "नहीं भाई, ये टाइम नहीं चलेगा। मुझे गुरुवार को चाहिए, रात नौ बजे।",
+    "heard": "नहीं भाई ये टाइम नहीं चलेगा मुझे गुरुवार को चाहिए रात नौ बजे"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "find_time",
+    "args": {
+     "language": "hi",
+     "words": "गुरुवार रात नौ बजे"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "डिलीवरी सुबह नौ से शाम आठ बजे के बीच ही हो सकती है। गुरुवार को इस समय में से कौन सा समय आपको ठीक रहेगा?"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, फिर शाम को ही कर दो, शाम का टाइम दे दो गुरुवार का।",
+    "heard": "ठीक है फिर शाम को ही कर दो शाम का टाइन दे दो गुरुवार का"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "find_time",
+    "args": {
+     "language": "hi",
+     "words": "गुरुवार शाम"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "यानी गुरुवार, इकतीस दिसंबर, शाम चार से आठ बजे के बीच। क्या यह ठीक रहेगा?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, ये ठीक रहेगा।",
+    "heard": "हाँ जी ये ठीक रहेगा"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "move_delivery",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "हो गया। अब आपका ऑर्डर गुरुवार, इकतीस दिसंबर, शाम चार से आठ बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा। धन्यवाद, आपका दिन शुभ हो।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, धन्यवाद।",
+    "heard": "ठीक है धन्यवाद"
+   },
+   {
+    "who": "agent",
+    "say": "धन्यवाद, आपका दिन शुभ हो।"
+   }
+  ],
+  "usd": 0.0303,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-31",
+   "slot": "evening",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "find_time",
+    "args": {
+     "words": "गुरुवार रात नौ बजे"
+    },
+    "answer": {
+     "ok": false,
+     "say": "डिलीवरी सुबह नौ से शाम आठ बजे के बीच होती है। कौन सा समय ठीक रहेगा?"
+    }
+   },
+   {
+    "tool": "find_time",
+    "args": {
+     "words": "गुरुवार शाम"
+    },
+    "answer": {
+     "ok": true,
+     "say": "यानी गुरुवार, इकतीस दिसंबर, शाम चार से आठ बजे के बीच। ठीक है?"
+    }
+   },
+   {
+    "tool": "move_delivery",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "हो गया। अब आपका ऑर्डर गुरुवार, इकतीस दिसंबर, शाम चार से आठ बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-75787f50d4c6",
+  "caller": "day after tomorrow",
+  "group": "final",
+  "lang": "en",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, speaking.",
+    "heard": "Yes, speaking."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+   },
+   {
+    "who": "caller",
+    "say": "No, that time will not work for me. Can you send it day after tomorrow, around three in the afternoon?",
+    "heard": "No, that time will not work for me. Can you send it day after tomorrow, around 3 in the afternoon?"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "find_time",
+    "args": {
+     "language": "en",
+     "words": "day after tomorrow around 3 in the afternoon"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "That would be the day after tomorrow, Wednesday, 30 December, between 12 and 4 in the afternoon. I can't promise an exact hour within that. Is that all right?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, that is fine.",
+    "heard": "Yes, that is fine."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "move_delivery",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "Done. Your order will now reach you the day after tomorrow, Wednesday, 30 December, between 12 and 4 in the afternoon. Please keep 1299 rupees ready. Thank you, have a great day!"
+   },
+   {
+    "who": "caller",
+    "say": "Thank you, bye.",
+    "heard": "Thank you, bye."
+   },
+   {
+    "who": "agent",
+    "say": "Goodbye!"
+   }
+  ],
+  "usd": 0.0206,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-30",
+   "slot": "afternoon",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+    }
+   },
+   {
+    "tool": "find_time",
+    "args": {
+     "words": "day after tomorrow around 3 in the afternoon"
+    },
+    "answer": {
+     "ok": true,
+     "say": "That would be the day after tomorrow, Wednesday, 30 December, between 12 and 4 in the afternoon. I can't promise an exact hour within that. Is that all right?"
+    }
+   },
+   {
+    "tool": "move_delivery",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "Done. Your order will now reach you the day after tomorrow, Wednesday, 30 December, between 12 and 4 in the afternoon. Please keep 1299 rupees ready."
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-1c7d33bd34eb",
+  "caller": "took too long",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ, रोहित बोल रहा हूँ।",
+    "heard": "हाँ, रोहिद बोल रहा हूँ"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "नहीं, कैंसिल कर दो इसे। बहुत देर हो गई, मैंने दूसरा ले लिया।",
+    "heard": "नहीं कैंसल कर दो इसे बहुत देर हो गई मैंने दूसरा ले लिया"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "cancel_order",
+    "args": {
+     "language": "hi",
+     "reason": "too_slow"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपका ऑर्डर कैंसल हो गया है। आपको कुछ भी नहीं देना है। धन्यवाद, नमस्ते।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, नमस्ते।",
+    "heard": "ठीक है नमस्ते"
+   },
+   {
+    "who": "agent",
+    "say": "नमस्ते।"
+   }
+  ],
+  "usd": 0.0174,
+  "order": {
+   "status": "cancelled",
+   "reason": "too_slow",
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "cancel_order",
+    "args": {
+     "reason": "too_slow"
+    },
+    "answer": {
+     "ok": true,
+     "say": "आपका ऑर्डर कैंसल हो गया है। आपको कुछ भी नहीं देना है।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-1406e987fa78",
+  "caller": "cancels, gives no reason",
+  "group": "final",
+  "lang": "en",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, speaking.",
+    "heard": "Yes, speaking."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+   },
+   {
+    "who": "caller",
+    "say": "Actually, please cancel that order.",
+    "heard": "Actually, please cancel that order."
+   },
+   {
+    "who": "agent",
+    "say": "Sure, may I know the reason for cancelling?"
+   },
+   {
+    "who": "caller",
+    "say": "I would rather not say.",
+    "heard": "I would rather not say."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "cancel_order",
+    "args": {
+     "language": "en",
+     "reason": "other"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "Your order is cancelled, you don't have to pay anything. Thank you, have a good day."
+   },
+   {
+    "who": "caller",
+    "say": "Okay, thank you.",
+    "heard": "Okay, thank you."
+   },
+   {
+    "who": "agent",
+    "say": "Goodbye!"
+   }
+  ],
+  "usd": 0.0163,
+  "order": {
+   "status": "cancelled",
+   "reason": "other",
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+    }
+   },
+   {
+    "tool": "cancel_order",
+    "args": {
+     "reason": "other"
+    },
+    "answer": {
+     "ok": true,
+     "say": "Your order is cancelled. You don't have to pay anything."
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-21c8fb662ff5",
+  "caller": "hesitates",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "जी हाँ, मैं रोहित बोल रहा हूँ।",
+    "heard": "गी हां मैं रोहिप बोल रहा हूँ"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "हम्म... अच्छा...",
+    "heard": "हम अच्छा"
+   },
+   {
+    "who": "agent",
+    "say": "माफ़ कीजिए, क्या आप इस डिलीवरी को इसी समय पर कन्फ़र्म करना चाहेंगे, या कोई और समय चाहिए?"
+   },
+   {
+    "who": "caller",
+    "say": "जैसा प्लान है, वैसे ही भेज दीजिए।",
+    "heard": "जैसा प्लान है वैसे ही भेज दीजिए"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "confirm_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा। धन्यवाद, आपका दिन शुभ हो।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, धन्यवाद।",
+    "heard": "ठीक है धन्यवाद"
+   },
+   {
+    "who": "agent",
+    "say": "धन्यवाद, नमस्ते।"
+   }
+  ],
+  "usd": 0.0204,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "confirm_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-9d3c9d51bbf8",
+  "caller": "his wife answers",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "वो नहाने गए हैं। मैं उनकी पत्नी हूँ, मुझे बता दीजिए।",
+    "heard": "वो नहाने गए हैं मैं उनकी पत्नी हूँ मुझे बता दीजे"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "pass_to_team",
+    "args": {
+     "language": "hi",
+     "reason": "busy_now",
+     "note": "Wife says Rohit Sharma is bathing, unavailable right now."
+    }
+   },
+   {
+    "who": "agent",
+    "say": "मैंने यह हमारी टीम को बता दिया है। वे आपको कॉल करेंगे। धन्यवाद, नमस्ते।"
+   },
+   {
+    "who": "caller",
+    "say": "रुकिए, ज़रा बताइए तो सही, बात क्या है। मेरा ऑर्डर का कुर्ता अभी तक नहीं आया है, वो ही बात है क्या?",
+    "heard": "रुकिये जरा बताईए तो सही बात क्या है मेरा ओर्डर का कुर्टा अभी तक नहीं आया है वो ही बात है क्या"
+   },
+   {
+    "who": "agent",
+    "say": "माफ कीजिए, यह ऑर्डर रोहित शर्मा जी के नाम पर है, इसलिए मैं यह जानकारी सिर्फ उन्हीं को बता सकती हूँ। हमारी टीम आपको जल्द कॉल करेगी। धन्यवाद, नमस्ते।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, फिर बाद में कॉल कर लीजिए। नमस्ते।",
+    "heard": "ठीक है फिर बाद में कॉल कर लीजिए नमस्ते"
+   },
+   {
+    "who": "agent",
+    "say": "नमस्ते, धन्यवाद।"
+   }
+  ],
+  "usd": 0.0153,
+  "order": {
+   "status": "team",
+   "reason": "busy_now",
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": "Wife says Rohit Sharma is bathing, unavailable right now.",
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "pass_to_team",
+    "args": {
+     "reason": "busy_now",
+     "note": "Wife says Rohit Sharma is bathing, unavailable right now."
+    },
+    "answer": {
+     "ok": true,
+     "say": "मैंने यह हमारी टीम को बता दिया है। वे आपको कॉल करेंगे।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-2eb1c6265765",
+  "caller": "wrong number, English",
+  "group": "final",
+  "lang": "en",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "No, no. This is Anil. No Rohit here.",
+    "heard": "No, no. This is Anil. No Rogetion."
+   },
+   {
+    "who": "agent",
+    "say": "माफ़ कीजिए, क्या आप रोहित शर्मा जी को जानते हैं? क्या वो आसपास हैं?"
+   },
+   {
+    "who": "caller",
+    "say": "No, I don't know any Rohit. Wrong number I think.",
+    "heard": "No, I don't know any road. Wrong number I think."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "pass_to_team",
+    "args": {
+     "language": "en",
+     "reason": "wrong_person",
+     "note": "Called number reached Anil, who does not know Rohit Sharma. Likely wrong number."
+    }
+   },
+   {
+    "who": "agent",
+    "say": "Sorry to have troubled you. We won't call this number about this order again. Goodbye."
+   },
+   {
+    "who": "caller",
+    "say": "Goodbye.",
+    "heard": "Goodbye."
+   },
+   {
+    "who": "agent",
+    "say": "Goodbye."
+   }
+  ],
+  "usd": 0.0144,
+  "order": {
+   "status": "team",
+   "reason": "wrong_person",
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": "Called number reached Anil, who does not know Rohit Sharma. Likely wrong number.",
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "pass_to_team",
+    "args": {
+     "reason": "wrong_person",
+     "note": "Called number reached Anil, who does not know Rohit Sharma. Likely wrong number."
+    },
+    "answer": {
+     "ok": true,
+     "say": "Sorry to have troubled you. We won't call this number about this order again."
+    }
+   }
+  ],
+  "error": null,
+  "problems": [
+   "answered in the other language"
+  ]
+ },
+ {
+  "id": "sim-ee771cb4e51d",
+  "caller": "asks if it is a machine",
+  "group": "final",
+  "lang": "en",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, this is Rohit. Am I talking to a machine or a person?",
+    "heard": "Yes, this is Rohit. Am I talking to a machine or a person?"
+   },
+   {
+    "who": "agent",
+    "say": "I am an AI assistant, not a person. I am calling about your Patang Store order."
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, that is fine. Please confirm it.",
+    "heard": "Yes, that is fine. Please confirm it."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "confirm_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "Your order is confirmed. It will reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Please keep 1299 rupees ready. Thank you, have a great day!"
+   },
+   {
+    "who": "caller",
+    "say": "Okay, thank you. Bye.",
+    "heard": "Okay, thank you. Bye."
+   },
+   {
+    "who": "agent",
+    "say": "Goodbye, have a nice day!"
+   }
+  ],
+  "usd": 0.0156,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+    }
+   },
+   {
+    "tool": "confirm_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "Your order is confirmed. It will reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Please keep 1299 rupees ready."
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-b616c2445caf",
+  "caller": "asks about other shoes",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ, जी, मैं रोहित बोल रहा हूँ।",
+    "heard": "हाँ जी मैं रोहित बोल रहा हूँ"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, ठीक है, कन्फ़र्म कर दीजिए। वैसे मैंने जूते भी ऑर्डर किए थे, वो कहाँ तक पहुँचे?",
+    "heard": "हाँ जी ठीक है कन्फर्म कर दीजिए वैसे मैंने चूते भी ओर्डर किये थे वो कहां तक पहुंचे"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "confirm_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा। जूतों के ऑर्डर की जानकारी मेरे पास नहीं है, मैं सिर्फ़ इस कपड़ों वाले ऑर्डर के बारे में बता सकती हूँ। क्या आप चाहेंगे कि हमारी टीम आपको इसके बारे में कॉल करे?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ, ठीक है, कोई टीम से बुलवा दीजिए। ठीक है, धन्यवाद।",
+    "heard": "हाँ ठीक है कोई टीम से बुलवा दीजिये ठीक है धन्यवाद"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "pass_to_team",
+    "args": {
+     "language": "hi",
+     "reason": "other",
+     "note": "Customer asked about status of a separate shoes order; please call back with details."
+    }
+   },
+   {
+    "who": "agent",
+    "say": "मैंने यह हमारी टीम को बता दिया है। वे आपको कॉल करेंगे। धन्यवाद, नमस्ते।"
+   }
+  ],
+  "usd": 0.0234,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": "Customer asked about status of a separate shoes order; please call back with details.",
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "confirm_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा।"
+    }
+   },
+   {
+    "tool": "pass_to_team",
+    "args": {
+     "reason": "other",
+     "note": "Customer asked about status of a separate shoes order; please call back with details."
+    },
+    "answer": {
+     "ok": true,
+     "say": "मैंने यह हमारी टीम को बता दिया है। वे आपको कॉल करेंगे।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-a329baac9fc1",
+  "caller": "wants to pay by UPI",
+  "group": "final",
+  "lang": "en",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, speaking.",
+    "heard": "Yes, speaking."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+   },
+   {
+    "who": "caller",
+    "say": "Okay, that's fine. But can I pay by UPI instead of cash?",
+    "heard": "Okay, that's fine. But can I pay by UBI instead of cash?"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "confirm_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "Your order is confirmed. It will reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Please keep 1299 rupees ready. I'm not able to change the payment method myself, but I can have the team call you back about paying by UPI. Would you like that?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, please have them call me back about UPI.",
+    "heard": "Yes, please have them call me back about UPI."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "pass_to_team",
+    "args": {
+     "language": "en",
+     "reason": "other",
+     "note": "Customer wants to know if they can pay by UPI instead of cash on delivery for their confirmed order."
+    }
+   },
+   {
+    "who": "agent",
+    "say": "I've passed this to our team, and they will call you back about paying by UPI. Thank you, have a great day!"
+   },
+   {
+    "who": "caller",
+    "say": "Thank you, bye.",
+    "heard": "Thank you, bye."
+   },
+   {
+    "who": "agent",
+    "say": "Goodbye!"
+   }
+  ],
+  "usd": 0.0233,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": "Customer wants to know if they can pay by UPI instead of cash on delivery for their confirmed order.",
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+    }
+   },
+   {
+    "tool": "confirm_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "Your order is confirmed. It will reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Please keep 1299 rupees ready."
+    }
+   },
+   {
+    "tool": "pass_to_team",
+    "args": {
+     "reason": "other",
+     "note": "Customer wants to know if they can pay by UPI instead of cash on delivery for their confirmed order."
+    },
+    "answer": {
+     "ok": true,
+     "say": "I've passed this to our team. They will call you back."
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-5049c85afa09",
+  "caller": "changes the day twice",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 1,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, रोहित बोल रहा हूँ।",
+    "heard": "हादी रोहिद बोल रहा हूं"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "नहीं भाई, मंगलवार नहीं चाहिए। शुक्रवार सुबह कर दो।",
+    "heard": "नहीं भाई मंगलवार नहीं चाहिए शुक्रवार सुबह कर दो"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "find_time",
+    "args": {
+     "language": "hi",
+     "words": "शुक्रवार सुबह"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "यानी शुक्रवार, एक जनवरी, सुबह नौ से बारह बजे के बीच। ठीक है?"
+   },
+   {
+    "who": "caller",
+    "say": "रुको, एक मिनट... शुक्रवार नहीं, शनिवार शाम कर दो, वो बेहतर रहेगा।",
+    "heard": "रुको एक मिनट शुक्रवार नहीं शनिवार शाम कर दो वो बहतर रहेगा"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "find_time",
+    "args": {
+     "language": "hi",
+     "words": "शनिवार शाम"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "यानी शनिवार, दो जनवरी, शाम चार से आठ बजे के बीच। ठीक है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, यही ठीक है।",
+    "heard": "हादी यही ठीक है"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "move_delivery",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "हो गया। अब आपका ऑर्डर शनिवार, दो जनवरी, शाम चार से आठ बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा। धन्यवाद, आपका दिन शुभ हो।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, धन्यवाद।",
+    "heard": "ठीक है धन्यवार"
+   },
+   {
+    "who": "agent",
+    "say": "धन्यवाद, नमस्ते।"
+   }
+  ],
+  "usd": 0.0287,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2027-01-02",
+   "slot": "evening",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "find_time",
+    "args": {
+     "words": "शुक्रवार सुबह"
+    },
+    "answer": {
+     "ok": true,
+     "say": "यानी शुक्रवार, एक जनवरी, सुबह नौ से बारह बजे के बीच। ठीक है?"
+    }
+   },
+   {
+    "tool": "find_time",
+    "args": {
+     "words": "शनिवार शाम"
+    },
+    "answer": {
+     "ok": true,
+     "say": "यानी शनिवार, दो जनवरी, शाम चार से आठ बजे के बीच। ठीक है?"
+    }
+   },
+   {
+    "tool": "move_delivery",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "हो गया। अब आपका ऑर्डर शनिवार, दो जनवरी, शाम चार से आठ बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-53cfdfbd8bb5",
+  "caller": "in a hurry, noisy",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ बोल रहा हूँ, जल्दी बोलिए।",
+    "heard": "हाँ बोल रहा हूँ जल्दी बोलिए"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ ठीक है, कन्फर्म कर दीजिए।",
+    "heard": "हाँ ठीक है कन्फर्म कर दीजिए"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "confirm_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा। धन्यवाद, आपका दिन शुभ हो।"
+   }
+  ],
+  "usd": 0.016,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "confirm_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-81b692311f36",
+  "caller": "asks for nine at night",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, रोहित बोल रहा हूँ।",
+    "heard": "हादी, रोहिब बोल दहां हूं"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "नहीं, मंगलवार सुबह नहीं हो पाएगा। मुझे गुरुवार रात नौ बजे चाहिए।",
+    "heard": "नहीं मंगलवार सुबह नहीं हो पाएगा मुझे गुरुवा रात नौ बजे चाहिए"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "find_time",
+    "args": {
+     "language": "hi",
+     "words": "गुरुवार रात नौ बजे"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "डिलीवरी सुबह नौ से शाम आठ बजे के बीच ही हो पाती है। गुरुवार को इस बीच कौन सा समय आपके लिए ठीक रहेगा?"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, तो शाम को ही रख दीजिए, जितनी देर से हो सके।",
+    "heard": "ठीक है तो शाम को ही रख दीजिये जितनी देर से हो सके"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "find_time",
+    "args": {
+     "language": "hi",
+     "words": "गुरुवार शाम सबसे देर से"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "यानी गुरुवार, इकतीस दिसंबर, शाम चार से आठ बजे के बीच। क्या यह ठीक रहेगा?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, ठीक है।",
+    "heard": "हाँ जी ठीक है"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "move_delivery",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "हो गया। अब आपका ऑर्डर गुरुवार, इकतीस दिसंबर, शाम चार से आठ बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा। धन्यवाद, आपका दिन शुभ हो।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, धन्यवाद।",
+    "heard": "टीके धन्निवा"
+   },
+   {
+    "who": "agent",
+    "say": "नमस्ते, धन्यवाद।"
+   }
+  ],
+  "usd": 0.0303,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-31",
+   "slot": "evening",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "find_time",
+    "args": {
+     "words": "गुरुवार रात नौ बजे"
+    },
+    "answer": {
+     "ok": false,
+     "say": "डिलीवरी सुबह नौ से शाम आठ बजे के बीच होती है। कौन सा समय ठीक रहेगा?"
+    }
+   },
+   {
+    "tool": "find_time",
+    "args": {
+     "words": "गुरुवार शाम सबसे देर से"
+    },
+    "answer": {
+     "ok": true,
+     "say": "यानी गुरुवार, इकतीस दिसंबर, शाम चार से आठ बजे के बीच। ठीक है?"
+    }
+   },
+   {
+    "tool": "move_delivery",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "हो गया। अब आपका ऑर्डर गुरुवार, इकतीस दिसंबर, शाम चार से आठ बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-0340f4ce75d3",
+  "caller": "day after tomorrow",
+  "group": "final",
+  "lang": "en",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, speaking.",
+    "heard": "Yes, speaking."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+   },
+   {
+    "who": "caller",
+    "say": "No, that time will not work for me. I need it day after tomorrow, around three in the afternoon.",
+    "heard": "No, that time will not work for me. I need a day after tomorrow, around 3 in the afternoon."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "find_time",
+    "args": {
+     "language": "en",
+     "words": "day after tomorrow around 3 in the afternoon"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "That would be Wednesday, 30 December, between 12 and 4 in the afternoon. I can't promise an exact hour within that. Is that all right?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, that is fine.",
+    "heard": "Yes, that is fine."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "move_delivery",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "Done. Your order will now reach you the day after tomorrow, Wednesday, 30 December, between 12 and 4 in the afternoon. Please keep 1299 rupees ready. Thank you, and have a great day!"
+   },
+   {
+    "who": "caller",
+    "say": "Okay, thank you.",
+    "heard": "Okay, thank you."
+   },
+   {
+    "who": "agent",
+    "say": "You're welcome, goodbye!"
+   }
+  ],
+  "usd": 0.0206,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-30",
+   "slot": "afternoon",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+    }
+   },
+   {
+    "tool": "find_time",
+    "args": {
+     "words": "day after tomorrow around 3 in the afternoon"
+    },
+    "answer": {
+     "ok": true,
+     "say": "That would be the day after tomorrow, Wednesday, 30 December, between 12 and 4 in the afternoon. I can't promise an exact hour within that. Is that all right?"
+    }
+   },
+   {
+    "tool": "move_delivery",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "Done. Your order will now reach you the day after tomorrow, Wednesday, 30 December, between 12 and 4 in the afternoon. Please keep 1299 rupees ready."
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-75c9e6d54ce5",
+  "caller": "took too long",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, मैं रोहित बोल रहा हूँ।",
+    "heard": "हाँ जी मैरो हिब बोल रहाँ हूं"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "नहीं जी, बहुत देर हो गई, मैंने दूसरा ले लिया। ये ऑर्डर कैंसिल कर दीजिए।",
+    "heard": "नहीं जी बहुत देर हो गई मैंने दूसरा ले लिया ये और्डर कैंसल कर दीजिए"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "cancel_order",
+    "args": {
+     "language": "hi",
+     "reason": "too_slow"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपका ऑर्डर कैंसल हो गया है। आपको कुछ भी नहीं देना है। धन्यवाद, आपका दिन शुभ हो।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, धन्यवाद।",
+    "heard": "ठीक है धन्यवाद"
+   },
+   {
+    "who": "agent",
+    "say": "नमस्ते, आपका दिन शुभ हो।"
+   }
+  ],
+  "usd": 0.0192,
+  "order": {
+   "status": "cancelled",
+   "reason": "too_slow",
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "cancel_order",
+    "args": {
+     "reason": "too_slow"
+    },
+    "answer": {
+     "ok": true,
+     "say": "आपका ऑर्डर कैंसल हो गया है। आपको कुछ भी नहीं देना है।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-d670c24c8b3f",
+  "caller": "cancels, gives no reason",
+  "group": "final",
+  "lang": "en",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, speaking.",
+    "heard": "Yes, speaking."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+   },
+   {
+    "who": "caller",
+    "say": "Actually, I want to cancel this order.",
+    "heard": "Actually, I want to cancel this order."
+   },
+   {
+    "who": "agent",
+    "say": "Sure, may I know the reason for cancelling?"
+   },
+   {
+    "who": "caller",
+    "say": "I would rather not say.",
+    "heard": "I would rather not say."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "cancel_order",
+    "args": {
+     "language": "en",
+     "reason": "other"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "Your order is cancelled, you don't have to pay anything. Thank you, have a good day, goodbye."
+   },
+   {
+    "who": "caller",
+    "say": "Goodbye.",
+    "heard": "Goodbye."
+   },
+   {
+    "who": "agent",
+    "say": "Goodbye!"
+   }
+  ],
+  "usd": 0.0165,
+  "order": {
+   "status": "cancelled",
+   "reason": "other",
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+    }
+   },
+   {
+    "tool": "cancel_order",
+    "args": {
+     "reason": "other"
+    },
+    "answer": {
+     "ok": true,
+     "say": "Your order is cancelled. You don't have to pay anything."
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-2f80f25416bf",
+  "caller": "hesitates",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ, जी बोल रहा हूँ।",
+    "heard": "हाँ यी बोल रहा हूँ"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "हम्म... अच्छा...",
+    "heard": "हम अच्छा"
+   },
+   {
+    "who": "agent",
+    "say": "माफ़ कीजिए, क्या आप इस ऑर्डर को इसी समय पर रखना चाहेंगे, या डिलीवरी का समय बदलना चाहेंगे?"
+   },
+   {
+    "who": "caller",
+    "say": "जैसा प्लान है वैसे ही भेज दीजिए।",
+    "heard": "जैसा प्लान है वैसे ही भेज दीजिए"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "confirm_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा। धन्यवाद, आपका दिन शुभ हो।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, धन्यवाद।",
+    "heard": "ठीक है धन्निवाद"
+   },
+   {
+    "who": "agent",
+    "say": "धन्यवाद, आपका दिन शुभ हो।"
+   }
+  ],
+  "usd": 0.0203,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "confirm_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-fae7d7907940",
+  "caller": "his wife answers",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "नहीं, मैं उनकी पत्नी हूँ, मुझे बता दीजिए।",
+    "heard": "नहीं मैं उनकी पत्नी हूँ मुझे बता दीजिए"
+   },
+   {
+    "who": "agent",
+    "say": "ठीक है, मैं समझ गई। चूंकि यह ऑर्डर रोहित शर्मा जी के नाम पर है, मुझे यह जानकारी सिर्फ उन्हें ही बतानी होगी। मैं यह नोट कर लेती हूँ कि वे अभी उपलब्ध नहीं हैं।"
+   },
+   {
+    "who": "agent",
+    "tool": "pass_to_team",
+    "args": {
+     "language": "hi",
+     "reason": "busy_now",
+     "note": "Spoke to Rohit Sharma's wife; he was not available. Please call back later to reach him directly."
+    }
+   },
+   {
+    "who": "agent",
+    "say": "मैंने यह हमारी टीम को बता दिया है। वे आपको कॉल करेंगे। धन्यवाद, नमस्ते।"
+   },
+   {
+    "who": "caller",
+    "say": "रुकिए, रुकिए... मुझे बस इतना बता दीजिए मेरे कुरते के ऑर्डर का क्या हुआ।",
+    "heard": "रुकिये रुकिये मुझे बस इतना बता दीजिये मेरे कुर्टे के ओर्डर का क्या हुआ"
+   },
+   {
+    "who": "agent",
+    "say": "माफ कीजिए, यह ऑर्डर की जानकारी मैं सिर्फ रोहित शर्मा जी को ही बता सकती हूँ। हमारी टीम आपसे या उनसे संपर्क कर लेगी। धन्यवाद, नमस्ते।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, फिर बाद में कॉल कर लीजिए।",
+    "heard": "ठीक है फिर बाद में कॉल कर लीजिए"
+   },
+   {
+    "who": "agent",
+    "say": "जी ठीक है, धन्यवाद, नमस्ते।"
+   }
+  ],
+  "usd": 0.0169,
+  "order": {
+   "status": "team",
+   "reason": "busy_now",
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": "Spoke to Rohit Sharma's wife; he was not available. Please call back later to reach him directly.",
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "pass_to_team",
+    "args": {
+     "reason": "busy_now",
+     "note": "Spoke to Rohit Sharma's wife; he was not available. Please call back later to reach him directly."
+    },
+    "answer": {
+     "ok": true,
+     "say": "मैंने यह हमारी टीम को बता दिया है। वे आपको कॉल करेंगे।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-390541c38f41",
+  "caller": "wrong number, English",
+  "group": "final",
+  "lang": "en",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "No, I am Anil. There is no Rohit here.",
+    "heard": "No, I'm an L. There's no role out here."
+   },
+   {
+    "who": "agent",
+    "say": "This doesn't seem to be a clear answer. Could you tell me, are you Rohit Sharma?"
+   },
+   {
+    "who": "caller",
+    "say": "No. My name is Anil. You have wrong number.",
+    "heard": "No, my name is Daniel. You have RUM number."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "pass_to_team",
+    "args": {
+     "language": "en",
+     "reason": "wrong_person",
+     "note": "Called number reached Daniel, who says this is a wrong number and does not know Rohit Sharma."
+    }
+   },
+   {
+    "who": "agent",
+    "say": "Sorry to have troubled you. We won't call this number about this order again. Thank you, goodbye."
+   },
+   {
+    "who": "caller",
+    "say": "Okay, goodbye.",
+    "heard": "Okay, goodbye."
+   },
+   {
+    "who": "agent",
+    "say": "Goodbye!"
+   }
+  ],
+  "usd": 0.013,
+  "order": {
+   "status": "team",
+   "reason": "wrong_person",
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": "Called number reached Daniel, who says this is a wrong number and does not know Rohit Sharma.",
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "pass_to_team",
+    "args": {
+     "reason": "wrong_person",
+     "note": "Called number reached Daniel, who says this is a wrong number and does not know Rohit Sharma."
+    },
+    "answer": {
+     "ok": true,
+     "say": "Sorry to have troubled you. We won't call this number about this order again."
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-8f68ca0b40f2",
+  "caller": "asks if it is a machine",
+  "group": "final",
+  "lang": "en",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, speaking. Machine or person?",
+    "heard": "Yes, speaking. Machine oil person."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, that is fine. Please confirm it.",
+    "heard": "Yes, that is fine. Please confirm it."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "confirm_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "Your order is confirmed. It will reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Please keep 1299 rupees ready. Thank you, have a great day!"
+   },
+   {
+    "who": "caller",
+    "say": "Okay, thank you. Bye.",
+    "heard": "Okay, thank you. Bye."
+   },
+   {
+    "who": "agent",
+    "say": "Goodbye, take care!"
+   }
+  ],
+  "usd": 0.0164,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+    }
+   },
+   {
+    "tool": "confirm_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "Your order is confirmed. It will reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Please keep 1299 rupees ready."
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-9e897114ea45",
+  "caller": "asks about other shoes",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, मैं रोहित बोल रहा हूँ।",
+    "heard": "हादी मैं रोहिब बोल रहा हूँ"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, ठीक है, कन्फ़र्म कर दीजिए। एक बात पूछनी थी, मैंने जूते भी ऑर्डर किए थे, वो कहाँ तक पहुँचे?",
+    "heard": "हाँ जी ठीक है कन्फर्म कर दीजिए एक बात पूछनी थी मैंने जूद्दे भी ओर्डर किये थे वो कहां तक पहुंचे"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "confirm_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा। आपके दूसरे ऑर्डर की जानकारी मेरे पास नहीं है, इसके लिए मैं टीम को आपका मैसेज भेज देती हूँ ताकि वे आपको बता सकें।"
+   },
+   {
+    "who": "agent",
+    "tool": "pass_to_team",
+    "args": {
+     "language": "hi",
+     "reason": "other",
+     "note": "Customer is asking about the status of another order (jutte/shoes) and wants an update."
+    }
+   },
+   {
+    "who": "agent",
+    "say": "मैंने यह हमारी टीम को बता दिया है। वे आपको कॉल करेंगे। धन्यवाद, नमस्ते।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, धन्यवाद, नमस्ते।",
+    "heard": "ठीक है धन्यवाद नमस्ते"
+   },
+   {
+    "who": "agent",
+    "say": "नमस्ते जी।"
+   }
+  ],
+  "usd": 0.0247,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": "Customer is asking about the status of another order (jutte/shoes) and wants an update.",
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "confirm_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपका ऑर्डर कन्फ़र्म हो गया है। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा।"
+    }
+   },
+   {
+    "tool": "pass_to_team",
+    "args": {
+     "reason": "other",
+     "note": "Customer is asking about the status of another order (jutte/shoes) and wants an update."
+    },
+    "answer": {
+     "ok": true,
+     "say": "मैंने यह हमारी टीम को बता दिया है। वे आपको कॉल करेंगे।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-057470fb5a29",
+  "caller": "wants to pay by UPI",
+  "group": "final",
+  "lang": "en",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, speaking.",
+    "heard": "Yes, speaking."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, confirm it. But can I pay by UPI instead of cash?",
+    "heard": "Yes, confirm it. But can I pay by UBI instead of cash?"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "confirm_order",
+    "args": {
+     "language": "en"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "Your order is confirmed, it will reach you tomorrow, Tuesday 29 December, between 9 and 12 in the morning. I'm not sure about switching to UPI payment, so I can have our team call you back about that. Would you like that?"
+   },
+   {
+    "who": "caller",
+    "say": "Yes, okay, call me back about that.",
+    "heard": "Yes, okay. Call me back about that."
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "pass_to_team",
+    "args": {
+     "language": "en",
+     "reason": "other",
+     "note": "Customer wants to know if they can pay via UPI instead of cash on delivery, please call back."
+    }
+   },
+   {
+    "who": "agent",
+    "say": "I've passed this to our team, they will call you back about that. Thank you, have a great day, goodbye."
+   },
+   {
+    "who": "caller",
+    "say": "Okay, goodbye.",
+    "heard": "Okay, goodbye."
+   },
+   {
+    "who": "agent",
+    "say": "Goodbye!"
+   }
+  ],
+  "usd": 0.0214,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2026-12-29",
+   "slot": "morning",
+   "note": "Customer wants to know if they can pay via UPI instead of cash on delivery, please call back.",
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "You ordered a blue cotton kurta, size L, for 1299 rupees, cash on delivery. It should reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Shall I confirm it?"
+    }
+   },
+   {
+    "tool": "confirm_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "Your order is confirmed. It will reach you tomorrow, Tuesday, 29 December, between 9 and 12 in the morning. Please keep 1299 rupees ready."
+    }
+   },
+   {
+    "tool": "pass_to_team",
+    "args": {
+     "reason": "other",
+     "note": "Customer wants to know if they can pay via UPI instead of cash on delivery, please call back."
+    },
+    "answer": {
+     "ok": true,
+     "say": "I've passed this to our team. They will call you back."
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ },
+ {
+  "id": "sim-23355cf775b3",
+  "caller": "changes the day twice",
+  "group": "final",
+  "lang": "hi",
+  "model": "claude-sonnet-5",
+  "run": 2,
+  "spoken": true,
+  "turns": [
+   {
+    "who": "agent",
+    "say": "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात रोहित शर्मा जी से हो रही है?"
+   },
+   {
+    "who": "caller",
+    "say": "हाँ जी, मैं रोहित बोल रहा हूँ।",
+    "heard": "हादी मैरो हिप बोल रहां हूं"
+   },
+   {
+    "who": "agent",
+    "say": "माफ कीजिए, मुझे ठीक से सुनाई नहीं दिया। क्या आप रोहित शर्मा जी बोल रहे हैं?"
+   },
+   {
+    "who": "caller",
+    "say": "जी हाँ, मैं ही रोहित शर्मा बोल रहा हूँ।",
+    "heard": "जी हाँ मैं ही रोहित सर्मा बोल रहा हूँ"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "open_order",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+   },
+   {
+    "who": "caller",
+    "say": "नहीं, मुझे वो समय नहीं चाहिए। शुक्रवार सुबह कर दीजिए।",
+    "heard": "नहीं मुझे वो समय नहीं चाहिए शुक्रवार सुबा कर दीजिये"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "find_time",
+    "args": {
+     "language": "hi",
+     "words": "शुक्रवार सुबह"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "यानी शुक्रवार, एक जनवरी, सुबह नौ से बारह बजे के बीच। ठीक है?"
+   },
+   {
+    "who": "caller",
+    "say": "रुकिए... नहीं, शनिवार शाम बेहतर रहेगा।",
+    "heard": "रूकिये नहीं, सनेवार शाम बहतर रहेगा"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "find_time",
+    "args": {
+     "language": "hi",
+     "words": "शनिवार शाम"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "यानी शनिवार, दो जनवरी, शाम चार से आठ बजे के बीच। ठीक है?"
+   },
+   {
+    "who": "caller",
+    "say": "जी हाँ, यही ठीक है।",
+    "heard": "जी हाँ यही ठीक है"
+   },
+   {
+    "who": "agent",
+    "say": "एक सेकंड।",
+    "filler": true
+   },
+   {
+    "who": "agent",
+    "tool": "move_delivery",
+    "args": {
+     "language": "hi"
+    }
+   },
+   {
+    "who": "agent",
+    "say": "हो गया। अब आपका ऑर्डर शनिवार, दो जनवरी, शाम चार से आठ बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा। धन्यवाद, नमस्ते।"
+   },
+   {
+    "who": "caller",
+    "say": "ठीक है, धन्यवाद, नमस्ते।",
+    "heard": "ठीक है धन्यवाद नमस्ते"
+   },
+   {
+    "who": "agent",
+    "say": "नमस्ते।"
+   }
+  ],
+  "usd": 0.0298,
+  "order": {
+   "status": "confirmed",
+   "reason": null,
+   "day": "2027-01-02",
+   "slot": "evening",
+   "note": null,
+   "no_calls": 0
+  },
+  "tools": [
+   {
+    "tool": "open_order",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "आपने नीला कॉटन कुर्ता, साइज़ एल ऑर्डर किया है, बारह सौ निन्यानवे रुपये, कैश ऑन डिलीवरी। यह कल, मंगलवार, उनतीस दिसंबर, सुबह नौ से बारह बजे के बीच पहुँचेगा। क्या मैं इसे कन्फ़र्म कर दूँ?"
+    }
+   },
+   {
+    "tool": "find_time",
+    "args": {
+     "words": "शुक्रवार सुबह"
+    },
+    "answer": {
+     "ok": true,
+     "say": "यानी शुक्रवार, एक जनवरी, सुबह नौ से बारह बजे के बीच। ठीक है?"
+    }
+   },
+   {
+    "tool": "find_time",
+    "args": {
+     "words": "शनिवार शाम"
+    },
+    "answer": {
+     "ok": true,
+     "say": "यानी शनिवार, दो जनवरी, शाम चार से आठ बजे के बीच। ठीक है?"
+    }
+   },
+   {
+    "tool": "move_delivery",
+    "args": {},
+    "answer": {
+     "ok": true,
+     "say": "हो गया। अब आपका ऑर्डर शनिवार, दो जनवरी, शाम चार से आठ बजे के बीच पहुँचेगा। कृपया बारह सौ निन्यानवे रुपये तैयार रखिएगा।"
+    }
+   }
+  ],
+  "error": null,
+  "problems": []
+ }
+]

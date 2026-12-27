@@ -5,7 +5,10 @@ from .shop import CANCEL_REASONS, TEAM_REASONS
 MODEL = "claude-sonnet-5"
 WELCOME = "नमस्ते! मैं पतंग स्टोर की ए आई असिस्टेंट प्रिया बोल रही हूँ। क्या मेरी बात {customer_name} जी से हो रही है?"
 GOODBYE = "पतंग स्टोर से जुड़ने के लिए धन्यवाद। नमस्ते!"
-ONE_SECOND = "एक सेकंड।"        # without it Bolna's engine fills the wait with an English sentence, also on a Hindi call
+ONE_SECOND = "एक सेकंड।"
+# Without a line of its own, Bolna's engine fills the wait with an English sentence, also on a Hindi call. It uses "en" only
+# when it takes the call to be in English; it starts out from the recogniser's language, which is hi.
+WAIT = {"hi": ONE_SECOND, "en": "One second."}
 
 PROMPT = """You are Priya, the AI phone assistant of Patang Store, an online clothes shop in India. You called {customer_name} about one cash-on-delivery order. Get one clear answer: keep the order, move the delivery, or cancel it.
 
@@ -46,7 +49,7 @@ LANGUAGE = {"type": "string", "enum": ["hi", "en"], "description": "The language
 
 def _tool(name, description, properties=None):
     properties = {"language": LANGUAGE, **(properties or {})}
-    return {"name": name, "description": description, "key": "custom_task", "pre_call_message": ONE_SECOND,
+    return {"name": name, "description": description, "key": "custom_task", "pre_call_message": WAIT,
             "parameters": {"type": "object", "properties": properties, "required": list(properties)}}
 
 

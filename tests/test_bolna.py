@@ -119,6 +119,7 @@ def test_bolnas_own_engine_accepts_it():
     # The reason for pre_call_message: without one, a Hindi caller hears this English sentence.
     assert compute_function_pre_call_message("hi", "find_time", None).startswith("Just give me a moment")
     assert compute_function_pre_call_message("hi", "find_time", p.pre_call_message) == "एक सेकंड।"
+    assert compute_function_pre_call_message("en", "find_time", p.pre_call_message) == "One second."
 
 
 def test_bolnas_api_spec_accepts_it():

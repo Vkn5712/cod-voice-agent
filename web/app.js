@@ -68,6 +68,6 @@ fetch('calls.json').then(r => r.json()).then(d => {
   });
   const score = (s, text) => { const p = el('div'); p.append(el('b', `${s.good} of ${s.calls}`), text); return p; };
   $('scores').append(score(d.spoken, 'spoken calls were good'), score(d.typed, 'typed calls were good'));
-  $('scoretext').textContent = `${d.callers} callers were kept apart while the prompt was being written, and called only once it was finished. A call is good when the order in the database matches what the caller wanted, nothing was told to a stranger, and the agent kept to the caller's language. Code decides that, not a model. The language model costs about $${d.typed.usd.toFixed(2)} a call.`;
+  $('scoretext').textContent = `These ${d.callers} callers were kept unused until the agent's instructions were final. An earlier exam with 12 other callers went worse, 27 of 36, and led to several of the changes below. A call is good when the order in the database matches what the caller wanted, nothing was told to a stranger, and the agent kept to the caller's language. Code decides that, not a model. The language model costs about $${d.typed.usd.toFixed(2)} a call.`;
   pick(0);
 });
