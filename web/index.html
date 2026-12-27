@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COD voice agent: a Hindi and English phone agent</title>
+<meta name="description" content="A phone agent that confirms, moves or cancels cash-on-delivery orders in Hindi and English. Listen to its test calls.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23c2410c' d='M16 2 29 14 16 30 3 14z'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 29 14 16 30 3 14z"/></svg> Patang Store <span>(a made-up shop)</span></p>
+  <h1>“नमस्ते, क्या मेरी बात रोहित जी से हो रही है?”</h1>
+  <p class="lead">A phone agent that calls about a cash-on-delivery order and confirms it, moves it or cancels it, in Hindi, English or both at once. It is built for <a href="https://www.bolna.ai">Bolna</a>.</p>
+</header>
+<main>
+  <section class="calls" aria-labelledby="listen">
+    <h2 id="listen">Listen to a test call</h2>
+    <p>These are tests, not real customers. Claude plays the caller, a synthetic voice says the words, and the sound is cut down to phone quality with noise added. A speech recogniser turns it back into text, and the agent only gets that text.</p>
+    <div class="layout">
+      <nav aria-label="Test calls"><ul id="list"></ul></nav>
+      <div class="stage">
+        <div class="player">
+          <button id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="icon" d="M7 4v16l13-8z"/></svg><span id="playword">Play</span></button>
+          <input id="seek" type="range" min="0" value="0" step="0.1" aria-label="Position in the call">
+          <span id="time">0:00</span>
+          <audio id="audio" preload="none"></audio>
+        </div>
+        <p id="wish"></p>
+        <div class="two">
+          <ol id="turns" tabindex="0" aria-label="What was said"></ol>
+          <aside aria-label="The order in the shop's system">
+            <h3>Order PT-4821</h3>
+            <dl>
+              <dt>Status</dt><dd id="status"></dd>
+              <dt>Delivery</dt><dd id="when"></dd>
+              <dt>Item</dt><dd>Blue cotton kurta, L</dd>
+              <dt>To pay</dt><dd>₹1,299 in cash</dd>
+            </dl>
+            <p id="note"></p>
+            <h3>Result</h3>
+            <p id="verdict"></p>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section aria-labelledby="results">
+    <h2 id="results">How it did</h2>
+    <div class="scores" id="scores"></div>
+    <p id="scoretext"></p>
+  </section>
+  <section aria-labelledby="learned" id="learnedbox">
+    <h2 id="learned">What the test calls changed</h2>
+    <ul class="learned">
+      <li><b>“हाँ, बोलिए” does not mean “I am Rohit”.</b> Many people in India answer any call that way. The agent took it as a yes and read the order out to a stranger. Now it asks once more.</li>
+      <li><b>It promised calls that nobody would make.</b> “Our team will call you back”, it said about a discount, and told no one. A check now looks for that sentence in every call and for the message to the team behind it.</li>
+      <li><b>It cancelled too fast.</b> A caller who changed his mind seconds later was told that nothing could be done, although the shop's system allowed it. Now it can bring the order back.</li>
+      <li><b>It treated his mother as a wrong number</b> and said that the shop would never call again. Now a relative means that Rohit is away.</li>
+      <li><b>It answered English callers in Hindi.</b> Now every tool asks for the caller's language and returns only that sentence.</li>
+      <li><b>Code works out the dates.</b> “कल नहीं, परसों शाम साढ़े पाँच” goes to a tested date reader. It returns one delivery slot, or a question when the words fit two.</li>
+      <li><b>Bolna's engine fills waits in English.</b> It says “Just give me a moment, I'll be back with you” during a tool call, even on a Hindi call, unless the tool brings its own line. This one says “एक सेकंड”.</li>
+    </ul>
+  </section>
+  <section aria-labelledby="limits">
+    <h2 id="limits">What this does not show</h2>
+    <p id="limitstext">No real phone call has been made yet. The agent definition passes the checks of Bolna's open-source engine and its published API spec, but the voices and the recogniser on this page are free stand-ins, not the Sarvam ones that a Bolna call would use. How fast it answers on a real line has not been measured. Pauses are shortened here.</p>
+    <p class="small">Voices: <a href="https://github.com/OHF-Voice/piper1-gpl">Piper</a> with hi_IN-priyamvada (CC BY-NC-SA 4.0), hi_IN-rohan (Indic TTS, IIT Madras) and speakers of the VCTK corpus (CC BY 4.0). Recogniser: Whisper large-v3-turbo.</p>
+    <p><a href="https://github.com/Vkn5712/cod-voice-agent">Code, prompt and tests on GitHub</a></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

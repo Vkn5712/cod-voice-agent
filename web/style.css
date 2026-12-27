@@ -1,0 +1,36 @@
+:root { color-scheme: light dark; --bg:#fbf7f0; --card:#fff; --ink:#221c15; --soft:#665c50; --line:#e4dacb; --kite:#b93c0a; --kite-ink:#fff; --caller:#e6eef7; --good:#17663a; --bad:#a3231c; --tool:#f6eddf }
+@media (prefers-color-scheme: dark) { :root { --bg:#17130f; --card:#211c17; --ink:#f3ebe0; --soft:#b9ac9b; --line:#3b332a; --kite:#ff8a52; --kite-ink:#1d1008; --caller:#22303f; --good:#7fd6a2; --bad:#ff9d94; --tool:#2d261e } }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 "Segoe UI","Noto Sans","Noto Sans Devanagari",system-ui,sans-serif }
+header, main { max-width:1120px; margin:auto; padding:0 20px }
+header { padding-top:36px }
+.mark { margin:0; font-weight:600; display:flex; align-items:center; gap:8px } .mark span { font-weight:400; color:var(--soft) } .mark svg { width:22px; fill:var(--kite) }
+h1 { font-size:clamp(1.8rem,5vw,3.1rem); line-height:1.35; margin:.5em 0 .3em; max-width:18em; text-wrap:balance }
+.lead { font-size:1.2rem; max-width:40em; margin:0 }
+h2 { font-size:1.5rem; margin:0 0 .4em } h3 { font-size:1rem; margin:0 0 .5em }
+section { padding:40px 0 0 } section > p { max-width:44em } section:last-child { padding-bottom:60px }
+a { color:var(--kite) }
+.layout { display:grid; grid-template-columns:230px minmax(0,1fr); gap:20px; margin-top:20px }
+#list { list-style:none; margin:0; padding:0; display:grid; gap:4px }
+#list button { width:100%; text-align:left; font:inherit; font-size:.95rem; line-height:1.3; color:inherit; background:none; border:1px solid transparent; border-radius:8px; padding:8px 10px; cursor:pointer }
+#list button:hover { background:var(--tool) } #list [aria-current=true] { background:var(--card); border-color:var(--kite); font-weight:600 }
+#list small { display:block; color:var(--soft); font-weight:400 }
+.stage { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; min-width:0 }
+.player { display:flex; align-items:center; gap:14px } #seek { flex:1; min-width:0; accent-color:var(--kite); height:24px } #time { font-variant-numeric:tabular-nums; color:var(--soft) }
+#play { display:flex; gap:8px; align-items:center; font:inherit; font-weight:600; background:var(--kite); color:var(--kite-ink); border:0; border-radius:99px; padding:9px 20px 9px 15px; cursor:pointer } #play svg { width:20px; fill:currentColor }
+:focus-visible { outline:3px solid var(--kite); outline-offset:2px }
+#wish { color:var(--soft); margin:14px 0 }
+.two { display:grid; grid-template-columns:minmax(0,1fr) 230px; gap:20px }
+#turns { list-style:none; margin:0; padding:4px 6px 4px 4px; height:470px; overflow:auto; display:flex; flex-direction:column; gap:9px }
+#turns li { max-width:86%; padding:8px 13px; border-radius:14px; background:var(--tool); transition:opacity .2s } #turns .caller { align-self:flex-end; background:var(--caller) }
+#turns .tool { align-self:center; max-width:100%; background:none; border:1px dashed var(--soft); font-size:.85rem; padding:4px 12px; overflow-wrap:anywhere }
+#turns .now { box-shadow:0 0 0 2px var(--kite) } #turns .later { opacity:.45 }
+#turns small { display:block; color:var(--soft); margin-top:3px }
+aside { border-left:1px solid var(--line); padding-left:18px } dl { margin:0 0 16px } dt { color:var(--soft); font-size:.85rem } dd { margin:0 0 9px; font-weight:600 }
+#note { font-size:.9rem; margin:-4px 0 16px; overflow-wrap:anywhere } #note:empty { display:none } #verdict { margin:0 } .good { color:var(--good); font-weight:600 } .bad { color:var(--bad); font-weight:600 }
+.scores { display:flex; flex-wrap:wrap; gap:14px 44px; margin:14px 0 } .scores b { display:block; font-size:2.4rem; line-height:1.15 } 
+.learned { padding-left:1.1em; max-width:46em } .learned li { margin:.7em 0 }
+@media (max-width:860px) { .layout, .two { grid-template-columns:minmax(0,1fr) } nav { overflow:auto } #list { grid-auto-flow:column; grid-auto-columns:170px } aside { border-left:0; border-top:1px solid var(--line); padding:16px 0 0 } #turns { height:400px } }
+@media (max-width:480px) { .stage { padding:14px } .player { flex-wrap:wrap } #play { flex:1; justify-content:center } #seek { flex:1 0 100%; order:3 } }
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; scroll-behavior:auto !important } }
+.small { font-size:.9rem; color:var(--soft) }
