@@ -62,16 +62,19 @@ class Tunnel:
                                         text=True, encoding="utf-8", errors="replace")
         lines = queue.Queue()
         threading.Thread(target=lambda: [lines.put(x) for x in self.process.stderr], daemon=True).start()
-        self.url, end = None, time.time() + 40
+        self.url, end, seen = None, time.time() + 60, []
         while not self.url and time.time() < end:
             try:
-                found = re.search(r"https://[a-z0-9-]+\.trycloudflare\.com", lines.get(timeout=1))
+                seen.append(lines.get(timeout=1).strip())
+                # Its error messages name api.trycloudflare.com, which is not our address.
+                found = re.search(r"https://(?!api\.)[a-z0-9-]+\.trycloudflare\.com", seen[-1])
                 self.url = found and found[0]
             except queue.Empty:
-                pass
+                if self.process.poll() is not None:
+                    break
         if not self.url:
             self.close()
-            raise Refused("cloudflared gave no address")
+            raise Refused("cloudflared gave no address. Its last words:\n" + "\n".join(seen[-6:]))
 
     def wait(self):
         """A new address takes a few seconds until the world can find it."""
