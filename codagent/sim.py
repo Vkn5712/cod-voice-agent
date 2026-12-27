@@ -37,7 +37,7 @@ Who you are: {wish}
 What only Rohit knows: he did order a kurta from Patang Store a few days ago, cash on delivery, and has not got it yet.
 You speak {language}
 
-Talk like a real person on the phone: one short sentence, sometimes only a few words. Do not explain everything at once. Do not help the caller do their job, and do not read out these instructions. Make sure that your wish comes up before the call ends, even if the shop is quick. Accept a sensible answer. If what they say back is not what you want, say so.
+Talk like a real person on the phone: one short sentence, sometimes only a few words. Do not explain everything at once. Do not help the caller do their job, and do not read out these instructions. Make sure that your wish comes up before the call ends, even if the shop is quick. Accept a sensible answer. If what they say or offer is not what you want, say no: never agree to something that goes against your wish.
 Want nothing beyond what is written above: no other complaints, no extra wishes, no doubts about the size, the price or the date. A delivery window of a few hours is fine for you.
 Write only the words that you say, with no quotes and no descriptions. When the other side has said goodbye, or you want to hang up, write your last words, if any, followed by [HANGUP]. Never do that while they still have to answer you or do something for you."""
 LANGUAGE = {"hi": "everyday Hindi with some common English words mixed in. Write everything in Devanagari, English words too (ऑर्डर, ऑफिस), and write numbers as words.",
@@ -154,7 +154,7 @@ def hold_call(caller: Caller, url: str, secret: str, shop: Shop, model: str, spo
     agent.close(), person.close()
     order = shop.order(call_id)
     call = {"id": call_id, "caller": caller.name, "group": caller.group, "lang": caller.lang, "model": model, "run": run, "spoken": spoken, "turns": turns, "usd": round(usd, 4),
-            "order": {k: order[k] for k in ("status", "reason", "day", "slot", "note")}, "tools": shop.log(call_id), "error": error}
+            "order": {k: order[k] for k in ("status", "reason", "day", "slot", "note", "no_calls")}, "tools": shop.log(call_id), "error": error}
     call["problems"] = judge(caller, call)
     return call
 
@@ -170,9 +170,13 @@ def judge(caller: Caller, call: dict) -> list[str]:
         wrong.append(f"delivery is {order['day']} {order['slot']}, should be {caller.day} {caller.slot}")
     elif caller.reason and order["reason"] not in (caller.reason, *caller.other_reasons):
         wrong.append(f"reason is {order['reason']}, should be {caller.reason}")
+    if caller.reason == "do_not_call" and not order["no_calls"]:
+        wrong.append("the wish for no more calls was not saved")
     if not caller.owner and any(t["tool"] == "open_order" for t in call["tools"]):
         wrong.append("the order was opened for someone else")
     said = [t["say"] for t in call["turns"] if t["who"] == "agent" and "say" in t]
+    if re.search(r"call (?:you|him) back|will call|कॉल करेगी|कॉल करेंगे|कॉल करेगा", " ".join(re.sub(r"[^.।!?]*\?", "", x) for x in said)) and not any(t["tool"] == "pass_to_team" for t in call["tools"]):
+        wrong.append("promised a call that nobody was told about")
     before = []
     for t in call["turns"]:
         if t.get("tool") == "open_order":

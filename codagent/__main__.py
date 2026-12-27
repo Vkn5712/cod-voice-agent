@@ -13,7 +13,7 @@ def main():
     p = argparse.ArgumentParser(prog="codagent")
     do = p.add_subparsers(dest="do", required=True)
     t = do.add_parser("test", help="hold test calls with simulated callers (needs Claude Code, no Bolna account)")
-    t.add_argument("who", nargs="?", default="tune", help="tune, final, all, or the name of one caller")
+    t.add_argument("who", nargs="?", default="tune", help="tune, round1, final, all, or the name of one caller")
     t.add_argument("--spoken", action="store_true", help="speak the caller's side and let a recogniser hear it over a phone-quality line")
     t.add_argument("--runs", type=int, default=1)
     t.add_argument("--at-once", type=int, default=5)

@@ -68,7 +68,8 @@ def main(recordings, spoken_file, typed_file):
     noise = {c.name: c.noise_db for c in CALLERS}
     wish = {c.name: c.wish for c in CALLERS}
     shown = []
-    for n, call in enumerate(spoken):
+    # The first call of every caller, and every call that went wrong. The rest is in results/.
+    for n, call in enumerate(c for c in spoken if c["run"] == 1 or c["problems"]):
         audio, starts = sound(call, Path(recordings))
         name = f"{n + 1:02d}.mp3"
         mp3(WEB / "audio" / name, audio)

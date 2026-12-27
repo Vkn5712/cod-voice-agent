@@ -37,7 +37,7 @@ class Shop:
         self.fixed_today, self.adopt = today, adopt_unknown_calls
         self.db.executescript("""
             CREATE TABLE IF NOT EXISTS orders (id TEXT PRIMARY KEY, customer TEXT, customer_en TEXT, item TEXT, item_hi TEXT,
-                amount INTEGER, day TEXT, slot TEXT, status TEXT DEFAULT 'waiting', reason TEXT, note TEXT);
+                amount INTEGER, day TEXT, slot TEXT, status TEXT DEFAULT 'waiting', reason TEXT, note TEXT, no_calls INTEGER DEFAULT 0);
             CREATE TABLE IF NOT EXISTS calls (id TEXT PRIMARY KEY, order_id TEXT NOT NULL, opened INTEGER DEFAULT 0, offer TEXT);
             CREATE TABLE IF NOT EXISTS log (call_id TEXT, at TEXT, tool TEXT, args TEXT, answer TEXT);""")
 
@@ -142,6 +142,7 @@ class Shop:
             return _say(True, "Sorry to have troubled you. We won't call this number about this order again.",
                         "माफ़ कीजिए, आपको परेशान किया। इस ऑर्डर के लिए इस नंबर पर दोबारा कॉल नहीं आएगा।")
         if reason == "do_not_call":
+            self._set(order, no_calls=1)        # a field of its own, because the order itself may still be wanted
             return _say(True, "Understood. We won't call you again.", "ठीक है, हम आपको दोबारा कॉल नहीं करेंगे।")
         return _say(True, "I've passed this to our team. They will call you back.", "मैंने यह हमारी टीम को बता दिया है। वे आपको कॉल करेंगे।")
 

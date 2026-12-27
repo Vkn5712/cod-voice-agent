@@ -69,6 +69,21 @@ def test_an_order_that_is_settled_is_not_opened_again(shop):
     assert "already cancelled" in shop.use("open_order", "later", {"language": "en"})["say"]
 
 
+def test_a_cancelled_order_can_be_saved_in_the_same_call(shop):
+    shop.use("open_order", "c1", {"language": "en"})
+    shop.use("cancel_order", "c1", {"language": "en", "reason": "other"})
+    shop.use("find_time", "c1", {"language": "en", "words": "Saturday morning"})
+    shop.use("move_delivery", "c1", {"language": "en"})
+    assert [shop.order("o1")[k] for k in ("status", "reason", "day")] == ["confirmed", None, "2027-01-02"]
+
+
+def test_no_more_calls_is_saved_beside_a_confirmed_order(shop):
+    shop.use("open_order", "c1", {"language": "en"})
+    shop.use("confirm_order", "c1", {"language": "en"})
+    shop.use("pass_to_team", "c1", {"language": "en", "reason": "do_not_call", "note": ""})
+    assert (shop.order("o1")["status"], shop.order("o1")["no_calls"]) == ("confirmed", 1)
+
+
 def test_a_dashboard_call_gets_its_own_order():
     s = Shop(today=MONDAY, adopt_unknown_calls=True)
     assert s.use("open_order", "web-call-1", {"language": "en"})["ok"]
