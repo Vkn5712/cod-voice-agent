@@ -3,6 +3,7 @@ import json
 import os
 import re
 import socket
+import sys
 import threading
 import time
 
@@ -11,6 +12,7 @@ import uvicorn
 
 from codagent import bolna
 from codagent.agent import PROMPT, TOOLS, body
+from codagent.bolna import Tunnel
 from tests.fake_bolna import fake
 
 
@@ -71,6 +73,24 @@ def test_refuses_a_bad_number_and_a_missing_key(api, monkeypatch):
     monkeypatch.delenv("BOLNA_API_KEY")
     with pytest.raises(bolna.Refused, match="BOLNA_API_KEY"):
         bolna.publish("https://x.example", "s")
+
+
+def test_the_tunnel_tries_twice_and_then_says_why(monkeypatch, tmp_path):
+    if os.environ.get("LIVE_TUNNEL"):
+        pytest.skip("the real one is in use")
+    script = tmp_path / "cloudflared.py"
+    ok = "print('INF |  https://some-words-here.trycloudflare.com  |', file=sys.stderr, flush=True); time.sleep(30)"
+    bad = "print('ERR failed: Post https://api.trycloudflare.com/tunnel', file=sys.stderr)"
+    script.write_text(f"import pathlib, sys, time\nf = pathlib.Path(sys.argv[1])\nif f.exists(): {ok}\nelse: f.touch(); {bad}\n")
+    real = bolna.subprocess.Popen
+    monkeypatch.setattr(bolna.shutil, "which", lambda name: name)
+    monkeypatch.setattr(bolna.subprocess, "Popen", lambda cmd, **k: real([sys.executable, str(script), str(tmp_path / "ran")], **k))
+    tunnel = Tunnel("http://127.0.0.1:1")
+    tunnel.close()
+    assert tunnel.url == "https://some-words-here.trycloudflare.com"
+    script.write_text(f"import sys\n{bad}\n")
+    with pytest.raises(bolna.Refused, match="ERR failed"):
+        Tunnel("http://127.0.0.1:1")
 
 
 def test_the_agent_is_complete():

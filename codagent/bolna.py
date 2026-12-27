@@ -58,23 +58,29 @@ class Tunnel:
         program = shutil.which("cloudflared")
         if not program:
             raise Refused("install cloudflared first (Windows: winget install Cloudflare.cloudflared), or pass --url with an address of your own")
+        for _ in range(2):              # these free addresses now and then fail to come up
+            self.url, words = self._start(program, local)
+            if self.url:
+                return
+            self.close()
+        raise Refused("cloudflared gave no address. Its last words:\n" + "\n".join(words[-6:]))
+
+    def _start(self, program: str, local: str) -> tuple[str | None, list[str]]:
         self.process = subprocess.Popen([program, "tunnel", "--no-autoupdate", "--url", local], stdout=subprocess.DEVNULL, stderr=subprocess.PIPE,
                                         text=True, encoding="utf-8", errors="replace")
-        lines = queue.Queue()
+        lines, seen, end = queue.Queue(), [], time.time() + 40
         threading.Thread(target=lambda: [lines.put(x) for x in self.process.stderr], daemon=True).start()
-        self.url, end, seen = None, time.time() + 60, []
-        while not self.url and time.time() < end:
+        while time.time() < end:
             try:
                 seen.append(lines.get(timeout=1).strip())
-                # Its error messages name api.trycloudflare.com, which is not our address.
-                found = re.search(r"https://(?!api\.)[a-z0-9-]+\.trycloudflare\.com", seen[-1])
-                self.url = found and found[0]
             except queue.Empty:
                 if self.process.poll() is not None:
                     break
-        if not self.url:
-            self.close()
-            raise Refused("cloudflared gave no address. Its last words:\n" + "\n".join(seen[-6:]))
+                continue
+            # Its error messages name api.trycloudflare.com, which is not our address.
+            if found := re.search(r"https://(?!api\.)[a-z0-9-]+\.trycloudflare\.com", seen[-1]):
+                return found[0], seen
+        return None, seen
 
     def wait(self):
         """A new address takes a few seconds until the world can find it."""
